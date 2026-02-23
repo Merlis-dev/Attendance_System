@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BE8E30BD-99DE-452A-9253-9A2558014361}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Attendance_System</RootNamespace>
+    <AssemblyName>Attendance_System</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Vector Cartoon Graduation Ceremony For Muslim Boys, Graduation Clipart, Cartoon Clipart, Muslim Clipart PNG Transparent Image and Clipart for Free Download.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLL\Attendance.cs" />
+    <Compile Include="PAL\Forms\FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PAL\Forms\FormLogin.Designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PAL\Forms\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PAL\Forms\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="PAL\Forms\FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PAL\Forms\FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Eo_circle_blue_arrow-right.svg.ico" />
+    <None Include="Resources\exclamation-xxl.ico" />
+    <None Include="Resources\open-eye.ico" />
+    <None Include="Resources\eye-password-hide-svgrepo-com.ico" />
+    <None Include="Resources\minimize-window-xxl.ico" />
+    <None Include="Resources\x-mark-3-xxl.ico" />
+    <None Include="Resources\x-mark-3-xxl.png" />
+    <None Include="Resources\Vector Cartoon Graduation Ceremony For Muslim Boys, Graduation Clipart, Cartoon Clipart, Muslim Clipart PNG Transparent Image and Clipart for Free Download.ico" />
+    <None Include="Resources\Vector Cartoon Graduation Ceremony For Muslim Boys, Graduation Clipart, Cartoon Clipart, Muslim Clipart PNG Transparent Image and Clipart for Free Download.jpg" />
+    <None Include="Resources\Eo_circle_blue_arrow-right.svg1.ico" />
+    <None Include="Resources\cute.png" />
+    <None Include="Resources\Vector Male Student Icon, Student Icons, Male Icons, Male Student PNG and Vector with Transparent Background for Free Download.ico" />
+    <None Include="Resources\Vector_Male_Student_Icon__Student_Icons__Male_Icons__Male_Student_PNG_and_Vector_with_Transparent_Background_for_Free_Download-removebg-preview.ico" />
+    <None Include="Resources\Vector_Male_Student_Icon__Student_Icons__Male_Icons__Male_Student_PNG_and_Vector_with_Transparent_Background_for_Free_Download-removebg-preview.png" />
+    <None Include="Resources\cute1.png" />
+    <None Include="Resources\arrow-down.png" />
+    <None Include="Resources\minimize-window-xxl %281%29.png" />
+    <None Include="Resources\minimize-window-xxl %281%29.ico" />
+    <None Include="Resources\up-circular-xxl.ico" />
+    <Content Include="Vector Cartoon Graduation Ceremony For Muslim Boys, Graduation Clipart, Cartoon Clipart, Muslim Clipart PNG Transparent Image and Clipart for Free Download.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
